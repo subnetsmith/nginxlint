@@ -1,5 +1,7 @@
 # nginxlint
 
+[![tests](https://github.com/subnetsmith/nginxlint/actions/workflows/ci.yml/badge.svg)](https://github.com/subnetsmith/nginxlint/actions/workflows/ci.yml)
+
 Reads an nginx config file and flags settings that leak files, weaken TLS or quietly drop security headers.
 
 ## Install
