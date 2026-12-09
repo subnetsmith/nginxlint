@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="849" height="382" viewBox="0 0 849 382" role="img" aria-label="java -jar nginxlint.jar nginx.conf and its output">
+<rect width="849" height="382" fill="#ffffff"/>
+<rect x="0.5" y="0.5" width="848" height="381" rx="10" fill="#f6f8fa" stroke="#d0d7de"/>
+<line x1="0.5" y1="40" x2="848.5" y2="40" stroke="#d0d7de"/>
+<circle cx="24" cy="20" r="5" fill="#d0d7de"/><circle cx="42" cy="20" r="5" fill="#d0d7de"/><circle cx="60" cy="20" r="5" fill="#d0d7de"/>
+<g font-family="ui-monospace, SFMono-Regular, Consolas, 'Liberation Mono', monospace" font-size="13">
+<text x="32" y="77" xml:space="preserve"><tspan fill="#1a7f37">$</tspan> <tspan fill="#1f2328" font-weight="700">java -jar nginxlint.jar nginx.conf</tspan></text>
+<text x="32" y="96" fill="#1f2328" xml:space="preserve">    5  <tspan fill="#0969da" font-weight="700">LOW</tspan>     server-tokens     nginx version is shown in headers and error pages; add</text>
+<text x="32" y="115" fill="#1f2328" xml:space="preserve">                              'server_tokens off;'</text>
+<text x="32" y="134" fill="#1f2328" xml:space="preserve">   11  <tspan fill="#cf222e" font-weight="700">HIGH</tspan>    ssl-protocols     TLSv1 is allowed; use TLSv1.2 TLSv1.3 only</text>
+<text x="32" y="153" fill="#1f2328" xml:space="preserve">   11  <tspan fill="#cf222e" font-weight="700">HIGH</tspan>    ssl-protocols     TLSv1.1 is allowed; use TLSv1.2 TLSv1.3 only</text>
+<text x="32" y="172" fill="#1f2328" xml:space="preserve">   12  <tspan fill="#cf222e" font-weight="700">HIGH</tspan>    ssl-ciphers       weak cipher 'RC4-SHA' is enabled</text>
+<text x="32" y="191" fill="#1f2328" xml:space="preserve">   18  <tspan fill="#cf222e" font-weight="700">HIGH</tspan>    alias-traversal   location '/downloads' has no trailing slash but alias</text>
+<text x="32" y="210" fill="#1f2328" xml:space="preserve">                              '/srv/downloads/' does: '/downloads../' reaches the parent folder</text>
+<text x="32" y="229" fill="#1f2328" xml:space="preserve">   19  <tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  autoindex         directory listing is on: anyone can see every file in the folder</text>
+<text x="32" y="248" fill="#1f2328" xml:space="preserve">   23  <tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  header-dropped    'location /api/' sets its own add_header, so</text>
+<text x="32" y="267" fill="#1f2328" xml:space="preserve">                              'Strict-Transport-Security' from line 14 no longer applies here</text>
+<text x="32" y="286" fill="#1f2328" xml:space="preserve">   23  <tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  header-dropped    'location /api/' sets its own add_header, so 'X-Frame-Options' from</text>
+<text x="32" y="305" fill="#1f2328" xml:space="preserve">                              line 15 no longer applies here</text>
+<text x="32" y="324" fill="#1f2328" xml:space="preserve">   27  <tspan fill="#9a6700" font-weight="700">MEDIUM</tspan>  open-status       stub_status page has no 'deny' rule, so anyone can read it</text>
+<text x="32" y="343" fill="#1f2328" xml:space="preserve"></text>
+<text x="32" y="362" fill="#59636e" xml:space="preserve">9 findings: 4 high, 4 medium, 1 low</text>
+</g>
+</svg>

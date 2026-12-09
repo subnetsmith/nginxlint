@@ -4,6 +4,11 @@
 
 Reads an nginx config file and flags settings that leak files, weaken TLS or quietly drop security headers.
 
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="docs/demo-dark.svg">
+  <img alt="Terminal: java -jar nginxlint.jar nginx.conf, with its real output on the included sample" src="docs/demo-light.svg">
+</picture>
+
 ## Install
 
 ```
